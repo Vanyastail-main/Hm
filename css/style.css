@@ -1,0 +1,452 @@
+*, *::before, *::after { 
+    box-sizing: border-box; 
+}
+
+body {
+    background-color: #1A1A1A;
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: 'Gilroy';
+    src: url('../fonts/Gilroy-ExtraBold.ttf') format('truetype');
+    font-weight: 800;
+}
+
+@font-face {
+    font-family: 'Gilroy';
+    src: url('../fonts/Gilroy-Bold.ttf') format('truetype');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'Gilroy';
+    src: url('../fonts/Gilroy-Medium.ttf') format('truetype');
+    font-weight: 500;
+}
+
+
+#main {
+    width: 1312px;
+    height: 672px;
+    margin: 64px auto 92px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 64px 132px 32px 132px;
+    border-radius: 64px;
+    background-image: url('../img/Bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#logo {
+    width: 48px;
+    height: 36px;
+}
+
+h1 {
+    width: 650px;
+    color: rgba(255, 255, 255, 1);
+    font-family: Gilroy;
+    font-size: 64px;
+    font-weight: 800;
+    line-height: 95%;
+    letter-spacing: -2%;
+    text-align: center;
+}
+
+#main-text {
+    width: 390px;
+    height: 66px;
+    color: rgba(255, 255, 255, 1);
+    font-family: Gilroy;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+#about_me {
+    width: 1312px;
+    height: 167px;
+    margin: 64px auto 92px auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 322px;
+}
+
+h2 {
+    margin: 0;
+    color: rgba(255, 255, 255, 1);
+    font-family: Gilroy;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 58px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+#card {
+    width: 555px;
+    height: 167px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+#content {
+    width: 451px;
+    height: 167px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+#name {
+    width: 420px;
+    height: 27px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+}
+
+h3 {
+    color: rgba(255, 255, 255, 1);
+    font-family: Gilroy;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 29px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+#table {
+    width: 451px;
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.row {
+    width: 451px;
+    height: 22px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 32px;
+}
+
+.a {
+    margin: 0;
+    width: 122px;
+    height: 22px;
+    opacity: 0.3;
+    color: rgba(255, 255, 255, 1);
+    font-family: Gilroy;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.b {
+    width: 297px;
+    height: 22px;
+    margin: 0;
+    color: rgba(255, 255, 255, 1);
+    font-family: Gilroy;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+#form {
+    width: 1312px;
+    height: 765px;
+    margin: 64px auto 92px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+#tittle1 {
+    width: 699px;
+    height: 87px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+#description {
+    margin: 0;
+    opacity: 0.4;
+    color: rgba(255, 255, 255, 1);
+    font-family: Gilroy;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 29px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+#form1 {
+    width: 1312px;
+    height: 654px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 32px;
+    border-radius: 56px;
+    background: rgba(35, 35, 35, 1);
+}
+
+#input1 {
+width: 1248px;
+height: 64px;
+display: flex;
+flex-direction: row;
+justify-content: flex-start;
+align-items: center;
+gap: 10px;
+padding: 19px 24px;
+border-radius: 24px;
+background: rgba(58, 58, 58, 1);
+}
+
+#input2 {
+    width: 1248px;
+    height: 414px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 16px 24px;
+    border-radius: 24px;
+    background: rgba(58, 58, 58, 1);
+}
+
+#button {
+    width: 277px;
+    height: 64px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10;
+    padding: 19px 16px 19px 16px;
+    border-radius: 24px;
+    background: rgba(48, 76, 166, 1);
+    opacity: 0.5;
+}
+
+.c {
+    margin: 0;
+    opacity: 0.5;
+    color: rgba(255, 255, 255, 1);
+    font-family: Gilroy;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 29px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+#cards {
+    width: 1312px;
+    height: 588px;
+    margin: 64px auto 92px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+#cards1 {
+    width: 1312px;
+    height: 511px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.cards {
+    width: 424px;
+    height: 511px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 24;
+    padding: 0px 0px 32px 0px;
+    border-radius: 56px;
+    background: rgba(35, 35, 35, 1);
+}
+
+.content {
+    width: 376px;
+    height: 196px;
+    margin: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.date {
+    margin: 0;
+    opacity: 0.5;
+    color: rgba(255, 255, 255, 1);
+    font-family: Gilroy;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 19px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.Frame {
+    width: 376px;
+    height: 171px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.title{
+    margin: 0;
+    color: rgba(255, 255, 255, 1);
+    font-family: Gilroy;
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 38px;
+    letter-spacing: -2%;
+    text-align: left;
+}
+
+.description {
+    margin: 0;
+    width: 376px;
+    height: 120px;
+    color: rgba(255, 255, 255, 1);
+    font-family: Gilroy;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+#futter {
+    width: 1312px;
+    height: 264px;
+    margin: 64px auto 0px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 101px;
+    padding: 18px 448px 18px 448px;
+    box-sizing: border-box;
+    border-top: 1px solid rgba(63, 62, 62, 1);
+}
+
+#futter1 {
+    width: 416px;
+    height: 91px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 23px;
+}
+
+.futter {
+    color: rgba(255, 255, 255, 1);
+    font-family: Gilroy;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 19px;
+    letter-spacing: -2%;
+    text-align: left;
+}
+
+#buttons {
+    width: 416px;
+    height: 49px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+}
+
+#button1 {
+    width: 204px;
+    height: 49px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 32px 16px 32px;
+    border-radius: 16px;
+    background: rgba(48, 76, 166, 1);
+}
+
+#button2 {
+    width: 204px;
+    height: 49px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 32px 16px 32px;
+    box-sizing: border-box;
+    border: 1px solid rgba(224, 224, 224, 1);
+    border-radius: 16px;
+}
+
+.button {
+    color: rgba(255, 255, 255, 1);
+    font-family: Gilroy;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 19px;
+    letter-spacing: 0%;
+    text-align: left;
+}
